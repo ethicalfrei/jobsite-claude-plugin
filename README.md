@@ -6,5 +6,5 @@ brief, the weekly safety meeting, an injury's first 24 hours, entering a vendor 
 dispatch wrap-up, a job health check, a field brief from the drawings and specs, a punch and safety walk, a
 change order draft, and the daily log.
 
-Install it from Claude's plugin directory. The plugin's own README, in the `jobsite` folder, says what it
+It is listed in Claude's plugin directory. The plugin's own README, in the `jobsite` folder, says what it
 does, what it never does, and how it handles data. Licensed MIT.

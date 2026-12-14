@@ -38,16 +38,36 @@ drafts work for you to finish in Jobsite.
   in your Jobsite account.
 - An injury beyond first aid is filed only after Claude tells you what filing does in Jobsite (refresher
   training, any training hold, OSHA recordability, any report-to-OSHA deadline) and you say yes — every time.
-- It never pays anyone, runs or releases a pay run, sends anything to a customer, vendor or GC, deletes
-  workers, changes permission roles, or overrides certifications.
+- It never pays anyone, runs or releases a pay run, marks anything paid, sends an estimate or an invoice,
+  messages a vendor or GC, deletes workers, changes permission roles, or overrides certifications.
 - Compliance answers (OSHA recordability, who is cleared for a task) are computed by Jobsite from the
   regulation and your training records, not guessed by the model.
 
-## Install
+## What the connector's tools can send, share, remove or change
 
-Install the plugin from Claude's plugin directory, then sign in to Jobsite when Claude first asks to
-connect. It needs a Jobsite plan that includes integrations. On Claude's web, desktop and phone apps you
-can also add the Jobsite connector on its own from Claude's connectors directory.
+Only when you allow changes, only as you, and only what your own Jobsite permissions allow:
+
+- **Send to your own people.** Notices, reminders, thanks and toolbox talks to your workers, foremen and
+  team, in Jobsite and on their phones, and sometimes by email.
+- **Send to a customer: one thing.** A payment reminder for one unpaid service invoice, by text or email.
+  Claude first shows you who gets it and the exact words, and sends only after your yes. It can't be unsent.
+- **Send to the Jobsite team.** Feedback you give about Jobsite, and the items of a plan to move over from
+  another system.
+- **Share a public link.** A read-only link to one compliance audit that opens without a login, for you to
+  pass on. You can revoke it in Jobsite.
+- **Remove.** Memory entries you ask it to forget, a worker from a group or from their job assignments, and
+  a post category (archived). It cannot delete workers or records.
+- **Change access.** Name a worker foreman on a job, which lets them file that job's daily log; fill an
+  empty stop-work on-call list; change company notification settings.
+- **Decide or file, final.** Your own pending approval step on a vendor bill, and a serious injury report.
+  Claude asks you before every one.
+- **Pay.** Nothing. No tool pays, schedules a payment or marks anything paid.
+- **Publish.** Nothing beyond that audit link. Website tools edit a draft only.
+
+## What you need
+
+A Jobsite account on a plan that includes integrations. The first time Claude uses a Jobsite tool, Jobsite
+asks you to sign in and approve the connection.
 
 ## Data handling
 
