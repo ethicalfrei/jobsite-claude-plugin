@@ -1,7 +1,7 @@
 # Jobsite for Claude
 
 Run your construction or home-services company by talking to Claude. This plugin connects Claude to
-[Jobsite](https://jobsitecerts.com) and adds ready-made workflows for the things you do every day: the
+Jobsite and adds ready-made workflows for the things you do every day: the
 morning brief, the weekly safety meeting, an injury's first 24 hours, entering a vendor invoice, pay-run
 prep, dispatch wrap-up, a job health check, a field brief from the drawings and specs, a punch and safety
 walk, a change order draft, and the daily log with schedule progress.
@@ -11,9 +11,8 @@ drafts work for you to finish in Jobsite.
 
 ## What's inside
 
-- **The Jobsite connector** (`.mcp.json`): `https://jobsitecerts.com/api/mcp`. You sign in to Jobsite
-  and approve the connection the first time you use it (OAuth). No API key or password is stored in the
-  plugin.
+- **The Jobsite connector** (in the plugin's MCP configuration). You sign in to Jobsite and approve the
+  connection the first time you use it (OAuth). No API key or password is stored in the plugin.
 - **Skills** (`skills/`):
 
   | Skill | Ask it like |
@@ -46,31 +45,21 @@ drafts work for you to finish in Jobsite.
 
 ## Install
 
-**Claude Code / Cowork**
-
-```
-/plugin marketplace add ethicalfrei/jobsite-claude-plugin
-/plugin install jobsite@jobsite
-```
-
-Then run `/mcp` and sign in to Jobsite when asked. Requires a Jobsite plan that includes integrations.
-
-**Claude (web, desktop and phone):** add the Jobsite connector from Claude's connectors directory, or as
-a custom connector with the URL `https://jobsitecerts.com/api/mcp`. Setup guide:
-[jobsitecerts.com/mcp](https://jobsitecerts.com/mcp).
+Install the plugin from Claude's plugin directory, then sign in to Jobsite when Claude first asks to
+connect. It needs a Jobsite plan that includes integrations. On Claude's web, desktop and phone apps you
+can also add the Jobsite connector on its own from Claude's connectors directory.
 
 ## Data handling
 
-This plugin sends data to exactly one place: **Jobsite** (`https://jobsitecerts.com`), through the
-connector above, only when Claude calls a Jobsite tool on your behalf. What it sends is the tool's
-input (for example, the invoice details Claude read or the question you asked); what comes back is your
-company's Jobsite data that your account may see. The skills themselves are instructions only; they
-contain no code and send nothing on their own.
+This plugin sends data to exactly one place: **Jobsite's own servers**, through the Jobsite connector the
+plugin adds, only when Claude calls a Jobsite tool on your behalf. What it sends is the tool's input (for
+example, the invoice details Claude read or the question you asked); what comes back is your company's
+Jobsite data that your account may see. The skills themselves are instructions only; they contain no code
+and send nothing on their own.
 
-- Privacy policy: <https://jobsitecerts.com/privacy>
-- Security: <https://jobsitecerts.com/security>
-- Support: <support@jobsitecerts.com>
+Jobsite's privacy policy, security page and support contact are linked from this plugin's directory
+listing.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. The license text is in the LICENSE file.
